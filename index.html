@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fundz Gift Card Exchange - Sell Gift Cards Fast</title>
+
+<meta name="theme-color" content="#0b0f14">
+
+<link rel="manifest" href="manifest.json">
+
+<style>
+:root{
+    --green:#16c784;
+    --green2:#0fa968;
+    --dark:#0b0f14;
+    --card:#121923;
+    --text:#ffffff;
+    --gray:#9ca3af;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Inter,Segoe UI,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--dark);
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:70px 0;
+}
+
+h2{
+    font-size:2rem;
+    margin-bottom:15px;
+}
+
+p{
+    color:var(--gray);
+    line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:#081018;
+    border-bottom:1px solid rgba(255,255,255,.06);
+}
+
+.nav-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.logo{
+    font-size:1.3rem;
+    font-weight:700;
+    color:var(--green);
+}
+
+.nav-links{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:14px;
+}
+
+.btn{
+    background:var(--green);
+    color:white;
+    padding:12px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    border:none;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.btn:hover{
+    background:var(--green2);
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    padding:90px 0;
+}
+
+.hero h1{
+    font-size:3rem;
+    line-height:1.2;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:650px;
+    margin:auto;
+}
+
+.hero-buttons{
+    margin-top:30px;
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.btn-outline{
+    border:1px solid var(--green);
+    background:transparent;
+    color:var(--green);
+}
+
+.stats{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.stat{
+    background:var(--card);
+    padding:20px;
+    border-radius:15px;
+}
+
+.stat h3{
+    color:var(--green);
+}
+
+/* CARDS */
+
+.card{
+    background:var(--card);
+    padding:25px;
+    border-radius:16px;
+}
+
+.grid-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.grid-3{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.grid-4{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+/* FORM */
+
+label{
+    display:block;
+    margin:12px 0 6px;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#1A2433;
+    color:white;
+}
+
+.result{
+    margin-top:15px;
+    background:#081820;
+    padding:20px;
+    border-left:4px solid var(--green);
+    border-radius:10px;
+}
+
+/* Popular Cards */
+
+.rate-card{
+    text-align:center;
+}
+
+.rate-card h4{
+    color:var(--green);
+    margin-bottom:8px;
+}
+
+/* FAQ */
+
+.faq-item{
+    background:var(--card);
+    margin-bottom:15px;
+    padding:20px;
+    border-radius:12px;
+}
+
+/* Footer */
+
+footer{
+    background:#070b10;
+    padding:40px 0;
+    text-align:center;
+    border-top:1px solid rgba(255,255,255,.06);
+}
+
+footer a{
+    color:var(--green);
+    text-decoration:none;
+    margin:0 10px;
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+.grid-2,
+.grid-3,
+.grid-4{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:2rem;
+}
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+.nav-links{
+    display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+<div class="container nav-content">
+<div class="logo">💸 Fundz</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#sell">Sell Card</a>
+<a href="#rates">Rates</a>
+<a href="#faq">FAQ</a>
+<a href="#sell" class="btn">Sell Now</a>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="container">
+
+<h1>Sell Gift Cards - Sell Fast, Securely, and Easily</h1>
+
+<p>
+Convert your gift cards to instant cash in Nigeria.
+Fast payout, trusted rates, secured transactions and
+24/7 support.
+</p>
+
+<div class="hero-buttons">
+<a href="#sell" class="btn">Sell Gift Card Now</a>
+<a href="#calculator" class="btn btn-outline">Check Rates</a>
+</div>
+
+<div class="stats">
+<div class="stat">
+<h3>10,000+</h3>
+<p>Successful Trades</p>
+</div>
+
+<div class="stat">
+<h3>4.9★</h3>
+<p>Customer Rating</p>
+</div>
+
+<div class="stat">
+<h3>Instant</h3>
+<p>Payment Processing</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- RATE CALCULATOR -->
+
+<section id="calculator">
+<div class="container">
+
+<h2>Rate Calculator</h2>
+
+<div class="card">
+
+<label>Gift Card</label>
+<select id="card">
+<option>Amazon</option>
+<option>Apple/iTunes</option>
+<option>Steam</option>
+<option>Google Play</option>
+<option>Walmart</option>
+<option>Visa</option>
+<option>Amex</option>
+<option>eBay</option>
+<option>Nike</option>
+<option>Sephora</option>
+</select>
+
+<label>Card Type</label>
+<select id="type">
+<option>E-code</option>
+<option>Physical</option>
+</select>
+
+<label>Amount (USD)</label>
+<input type="number" id="amount" placeholder="Enter Amount">
+
+<div class="result">
+<h3>Rate: ₦<span id="rate">1200</span> / $</h3>
+<h2>₦<span id="total">0</span></h2>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SELL FORM -->
+
+<section id="sell">
+<div class="container">
+
+<h2>Sell Gift Card</h2>
+
+<div class="card">
+
+<label>Full Name</label>
+<input type="text" id="name">
+
+<label>WhatsApp Number</label>
+<input type="text" id="phone">
+
+<label>Gift Card</label>
+<select id="sellCard">
+<option>Amazon</option>
+<option>Apple/iTunes</option>
+<option>Steam</option>
+<option>Google Play</option>
+<option>Walmart</option>
+<option>Visa</option>
+<option>Amex</option>
+<option>eBay</option>
+<option>Nike</option>
+<option>Sephora</option>
+</select>
+
+<label>Amount USD</label>
+<input type="number" id="sellAmount">
+
+<label>Payout Naira</label>
+<input type="text" id="payout" readonly>
+
+<label>Gift Card Code</label>
+<textarea id="code"></textarea>
+
+<label>Upload Card Image</label>
+<input type="file">
+
+<br><br>
+
+<button class="btn" onclick="sellCardNow()">
+Sell Now via WhatsApp
+</button>
+
+</div>
+</div>
+</section>
+
+<!-- WHY US -->
+
+<section>
+<div class="container">
+<h2>Why Choose Us</h2>
+
+<div class="grid-4">
+
+<div class="card">
+<h3>⚡ Instant Payment</h3>
+<p>Receive cash quickly.</p>
+</div>
+
+<div class="card">
+<h3>🔒 Secure & Safe</h3>
+<p>Trusted by thousands.</p>
+</div>
+
+<div class="card">
+<h3>💰 Best Rates</h3>
+<p>Competitive market rates.</p>
+</div>
+
+<div class="card">
+<h3>🕐 24/7 Support</h3>
+<p>Always available.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+
+<section>
+<div class="container">
+
+<h2>How It Works</h2>
+
+<div class="grid-3">
+
+<div class="card">
+<h3>1️⃣ Select Card</h3>
+<p>Choose gift card brand.</p>
+</div>
+
+<div class="card">
+<h3>2️⃣ Enter 
